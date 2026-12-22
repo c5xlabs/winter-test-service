@@ -1,7 +1,7 @@
 """Pin the Postgres schema the entity declares, without needing a database.
 
 The SQLite fixture used elsewhere cannot vouch for Postgres types, so compile the
-entity against the Postgres dialect and check the DDL against the README schema.
+entity against the Postgres dialect and check the DDL it produces.
 """
 
 from sqlalchemy.dialects import postgresql
