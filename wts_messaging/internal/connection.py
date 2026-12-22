@@ -20,7 +20,7 @@ def broker_url() -> str:
 
     1. ``RABBITMQ_URL`` — explicit override wins outright.
     2. ``WINTER_ENV`` set — derive the per-env slice provisioned by
-       ``winter provision <env>``: vhost **and** user ``wts-<env>`` on the
+       ``winter workspace provision <env>``: vhost **and** user ``wts-<env>`` on the
        shared workspace broker (host/port from ``RABBITMQ_HOST`` / ``RABBITMQ_PORT``,
        defaulting to ``localhost:5672``).
     3. Neither — fall back to the default ``/`` vhost with guest credentials so
